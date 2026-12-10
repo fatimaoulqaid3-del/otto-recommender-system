@@ -1,0 +1,34 @@
+# Données et fichiers volumineux
+*.jsonl
+*.parquet
+*.csv
+*.index
+*.model
+*.npy
+*.part
+lgbm_*.txt
+
+# Sorties du projet
+submission/
+parquet/
+covisit/
+w2v/
+candidates/
+models/
+validation/
+tmp/
+
+# Secrets (ne JAMAIS publier)
+kaggle.json
+.env
+*.key
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Système
+.DS_Store

@@ -1,0 +1,8 @@
+duckdb
+polars
+pyarrow
+lightgbm
+gensim
+faiss-cpu
+numpy
+psutil
